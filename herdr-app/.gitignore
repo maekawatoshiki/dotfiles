@@ -1,0 +1,22 @@
+# Herdr writes runtime state here; track only personal config.
+/*
+!/.gitignore
+!/keys.json
+!/settings.json
+!/themes/
+/themes/*
+!/themes/everforest.json
+!/layouts/
+/layouts/*
+!/layouts/dense.json
+!/mods/
+/mods/*
+!/mods/resource/
+!/mods/my-picker/
+!/mods/tmux-popup/
+!/mods/tmux-kill-pane/
+!/mods/tmux-kill-tab/
+# written into every mod folder by the app
+/mods/**/gpui-kit.d.ts
+/mods/**/herdr.d.ts
+/mods/**/jsconfig.json

@@ -1,0 +1,147 @@
+{
+  "global": {
+    "cmd-q": "app.quit",
+    "cmd-h": "pane.go:left",
+    "cmd-alt-h": "app.hide_others",
+    "cmd-m": "mod.open:tmux-popup",
+    "cmd-t": "tab.new",
+    "cmd-w": "tab.close",
+    "ctrl-tab": "tab.next",
+    "ctrl-shift-tab": "tab.prev",
+    "cmd-shift-]": "pane.swap:right",
+    "cmd-shift-[": "pane.swap:left",
+    "cmd-alt-]": "space.next",
+    "cmd-alt-[": "space.prev",
+    "cmd-]": "agent.next",
+    "cmd-[": "agent.prev",
+    "cmd-shift-l": {
+      "command": "pane.resize",
+      "args": {
+        "direction": "right",
+        "px": 54
+      }
+    },
+    "cmd-n": "tab.next",
+    "cmd-p": "tab.prev",
+    "cmd-shift-p": "app.palette",
+    "cmd-,": "app.settings",
+    "cmd-d": "pane.split:right",
+    "cmd-shift-d": "pane.split:down",
+    "cmd-shift-w": "pane.close",
+    "cmd-shift-enter": "pane.zoom",
+    "cmd-alt-left": "pane.go:left",
+    "cmd-alt-right": "pane.go:right",
+    "cmd-alt-up": "pane.go:up",
+    "cmd-alt-down": "pane.go:down",
+    "cmd-alt-shift-left": "pane.swap:left",
+    "cmd-alt-shift-right": "pane.swap:right",
+    "cmd-alt-shift-up": "pane.swap:up",
+    "cmd-alt-shift-down": "pane.swap:down",
+    "f2": "tab.rename",
+    "shift-f2": "space.rename",
+    "cmd-/": "app.help",
+    "cmd-shift-/": "app.help",
+    "cmd-b": "layout.toggle:sidebar",
+    "cmd-=": "app.zoom_in",
+    "cmd-+": "app.zoom_in",
+    "cmd--": "app.zoom_out",
+    "cmd-0": "app.zoom_reset",
+    "cmd-1": "tab.select:1",
+    "cmd-2": "tab.select:2",
+    "cmd-3": "tab.select:3",
+    "cmd-4": "tab.select:4",
+    "cmd-5": "tab.select:5",
+    "cmd-6": "tab.select:6",
+    "cmd-7": "tab.select:7",
+    "cmd-8": "tab.select:8",
+    "cmd-9": "tab.select:9",
+    "ctrl-1": "space.select:1",
+    "ctrl-2": "space.select:2",
+    "ctrl-3": "space.select:3",
+    "ctrl-4": "space.select:4",
+    "ctrl-5": "space.select:5",
+    "ctrl-6": "space.select:6",
+    "ctrl-7": "space.select:7",
+    "ctrl-8": "space.select:8",
+    "ctrl-9": "space.select:9",
+    "cmd-j": "pane.go:down",
+    "cmd-k": "pane.go:up",
+    "cmd-l": "pane.go:right",
+    "cmd-shift-h": {
+      "command": "pane.resize",
+      "args": {
+        "direction": "left",
+        "px": 54
+      }
+    },
+    "cmd-shift-j": {
+      "command": "pane.resize",
+      "args": {
+        "direction": "down",
+        "px": 102
+      }
+    },
+    "cmd-shift-k": {
+      "command": "pane.resize",
+      "args": {
+        "direction": "up",
+        "px": 102
+      }
+    },
+    "cmd-ctrl-h": {
+      "command": "pane.resize",
+      "args": {
+        "direction": "left",
+        "px": 54
+      }
+    },
+    "cmd-ctrl-j": {
+      "command": "pane.resize",
+      "args": {
+        "direction": "down",
+        "px": 102
+      }
+    },
+    "cmd-ctrl-k": {
+      "command": "pane.resize",
+      "args": {
+        "direction": "up",
+        "px": 102
+      }
+    },
+    "cmd-ctrl-l": {
+      "command": "pane.resize",
+      "args": {
+        "direction": "right",
+        "px": 54
+      }
+    },
+    "cmd-x": "mod.open:tmux-kill-pane",
+    "cmd-shift-7": "mod.open:tmux-kill-tab",
+    "cmd-z": "pane.zoom",
+    "cmd-\\": "pane.split:right",
+    "cmd-shift-'": "pane.split:down",
+    "cmd-;": "mod.open:my-picker",
+    "cmd-s": "mod.open:my-picker",
+    "cmd-shift-9": "space.prev",
+    "cmd-shift-0": "space.next",
+    "cmd-shift-;": "app.palette",
+    "cmd-shift-r": "layout.toggle:resource",
+    "cmd-shift-n": "space.new"
+  },
+  "terminal": {
+    "cmd-f": "terminal.search",
+    "cmd-a": "terminal.select_all",
+    "cmd-c": "terminal.copy",
+    "cmd-v": "terminal.paste",
+    "ctrl-v": "terminal.paste_image",
+    "alt-left": "send:\u001bb",
+    "alt-right": "send:\u001bf",
+    "alt-backspace": "send:\u0017",
+    "cmd-left": "send:\u0001",
+    "cmd-right": "send:\u0005",
+    "cmd-backspace": "send:\u0015",
+    "ctrl-enter": "send:\r",
+    "shift-enter": "send:\r"
+  }
+}

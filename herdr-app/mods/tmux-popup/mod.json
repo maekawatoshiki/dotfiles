@@ -1,0 +1,1 @@
+{ "place": "none", "title": "tmux popup", "overlay": { "kind": "popup", "at": "top", "offset": 40, "width": 220, "height": 36 } }

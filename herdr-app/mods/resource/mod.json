@@ -1,0 +1,1 @@
+{ "place": "none", "title": "Resource", "palette": [{ "title": "Resource monitor", "command": "layout.toggle", "args": { "id": "resource" }, "words": "cpu memory process top" }] }
