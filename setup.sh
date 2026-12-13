@@ -70,9 +70,10 @@ clone() {
 
 mkdir -p "${ZSH_CUSTOM}/plugins" "${ZSH_CUSTOM}/themes"
 
-clone https://github.com/ohmyzsh/ohmyzsh.git               "349b9e49ced7682e27927ffb34b6522f011f3e74" "${HOME}/.oh-my-zsh" # 2026-04-20
-clone https://github.com/zsh-users/zsh-autosuggestions.git "85919cd1ffa7d2d5412f6d3fe437ebdbeeec4fc5" "${ZSH_CUSTOM}/plugins/zsh-autosuggestions" # 2025-06-24
-clone https://github.com/romkatv/powerlevel10k.git         "604f19a9eaa18e76db2e60b8d446d5f879065f90" "${ZSH_CUSTOM}/themes/powerlevel10k" # 2026-03-14
+clone https://github.com/ohmyzsh/ohmyzsh.git                   "349b9e49ced7682e27927ffb34b6522f011f3e74" "${HOME}/.oh-my-zsh"                            # 2026-04-20
+clone https://github.com/zsh-users/zsh-autosuggestions.git     "85919cd1ffa7d2d5412f6d3fe437ebdbeeec4fc5" "${ZSH_CUSTOM}/plugins/zsh-autosuggestions"     # 2025-06-24
+clone https://github.com/zsh-users/zsh-syntax-highlighting.git "e6683f20e5c38d3e5447f45845d04ddda75d0f23" "${ZSH_CUSTOM}/plugins/zsh-syntax-highlighting" # 2026-10-09
+clone https://github.com/romkatv/powerlevel10k.git             "604f19a9eaa18e76db2e60b8d446d5f879065f90" "${ZSH_CUSTOM}/themes/powerlevel10k"            # 2026-03-14
 
 cp ./zshrc ~/.zshrc
 cp ./p10k.zsh ~/.p10k.zsh

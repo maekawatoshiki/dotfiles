@@ -11,7 +11,7 @@ export ZSH_CUSTOM="${HOME}/.oh-my-zsh-custom"
 ZSH_THEME="powerlevel10k/powerlevel10k"
 # ZSH_THEME="mortalscumbag"
 
-plugins=(git zsh-autosuggestions)
+plugins=(git zsh-autosuggestions zsh-syntax-highlighting)
 
 ZSH_AUTOSUGGEST_HIGHLIGHT_STYLE="fg=#888888,underline"
 
@@ -19,6 +19,12 @@ ZSH_AUTOSUGGEST_HIGHLIGHT_STYLE="fg=#888888,underline"
 [[ ! -f "${HOME}/.p10k.zsh" ]] || source "${HOME}/.p10k.zsh"
 
 source "${ZSH}/oh-my-zsh.sh"
+
+ZSH_HIGHLIGHT_STYLES[default]='fg=cyan'
+ZSH_HIGHLIGHT_STYLES[path]='fg=cyan,underline'
+ZSH_HIGHLIGHT_STYLES[path_prefix]='fg=cyan'
+ZSH_HIGHLIGHT_STYLES[single-hyphen-option]='fg=yellow'
+ZSH_HIGHLIGHT_STYLES[double-hyphen-option]='fg=yellow'
 
 source "${HOME}/.cargo/env"
 
